@@ -1,6 +1,6 @@
 # Sadra Allahyari
 
-Full-stack engineer and CTO at Molka, based in Tehran. Open to remote work and relocation.
+Full-stack engineer and CTO at Molka. Open to remote work and relocation.
 
 I joined Molka as an intern in 2022 and now lead its engineering team. I own a real estate platform end to end: a Django API, Next.js and React front ends, Android apps and an in-product AI assistant.
 
